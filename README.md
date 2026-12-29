@@ -1,3 +1,5 @@
+click here to view model online https://3dviewer.net/#model=https://raw.githubusercontent.com/alphaslider/Roland-p6-case-3d-model/main/roland_p6_case.stl
+
 # Roland P-6 Creative Sampler — 2-Piece 3D Case
 
 Parametric **OpenSCAD** design for a 2-piece studio tray and slip-over travel lid built around the official **Roland P-6** dimensions (**188 × 106 × 37 mm**).
